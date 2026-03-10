@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xml>
+
+	<NPCModel></NPCModel>
+	<AddBaseModel name="zolem" filename="zolem.elu"> </AddBaseModel>
+	<MakeAnimationMap ></MakeAnimationMap>
+
+	<AddAnimation name="idle"		filename="zolem_idle.elu.ani" 	 	gm="0"	motion_type="0" motion_loop_type="loop" > </AddAnimation>
+
+	<AddAnimation name="neglect"		filename="zolem_neglect.elu.ani" 	 	gm="0"	motion_type="0" motion_loop_type="loop" > 
+	</AddAnimation>
+
+
+	<AddAnimation name="melee_attacked1"	filename="zolem_damage_melee.elu.ani"  gm="1"	motion_type="0" motion_loop_type="loop" > </AddAnimation>
+	<AddAnimation name="melee_attacked2"	filename="zolem_damage_melee2.elu.ani" gm="1"	motion_type="0" motion_loop_type="loop" > </AddAnimation>
+	<AddAnimation name="range_attacked1"	filename="zolem_damage_range.elu.ani" 	gm="1"	motion_type="0" motion_loop_type="loop" > </AddAnimation>
+	<AddAnimation name="lightning"		filename="zolem_damage_lightning.elu.ani"  gm="1"	motion_type="0" motion_loop_type="loop" > </AddAnimation>
+
+	<AddAnimation name="melee_attack"	filename="zolem_standshot.elu.ani"		sound="fx2/FEM01" gm="1" motion_type="0" motion_loop_type="loop" 	> 
+	</AddAnimation>
+
+	<AddAnimation name="run"		filename="zolem_run.elu.ani"		 sound="fx_dash" gm="1" 	motion_type="0" motion_loop_type="loop" > 
+	</AddAnimation>
+
+	<AddAnimation name="die"		filename="zolem_die.elu.ani"		 sound="fx2/FEM10" gm="1"	motion_type="0" motion_loop_type="lastframe" 	> 
+	</AddAnimation>
+
+	<AddAnimation name="special_attack1" 	filename="zolem_special.elu.ani" gm="1" sound="fx2/FEM01" motion_type="0" motion_loop_type="lastframe" 	> 
+	</AddAnimation>
+	<AddAnimation name="special_attack2" 	filename="zolem_special2.elu.ani" gm="1" sound="fx2/FEM11" motion_type="0" motion_loop_type="lastframe" 	> 
+	</AddAnimation>
+
+	<AddAnimation name="stunned" 		filename="zolem_damage_down.elu.ani"	gm="1"	motion_type="0" motion_loop_type="lastframe" 	> </AddAnimation>
+
+</xml>

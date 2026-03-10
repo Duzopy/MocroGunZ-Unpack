@@ -1,0 +1,212 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<XML ID="Login">
+<Schema xmlns="MaietData" xmlns:dt="MaietDataTypes" />
+<!-- Rewritten Login, Source Changes Necessary --> 
+<!-- Base: Login Frame -->
+<FRAME item="Login">
+<FRAMELOOK>NullFrameLook</FRAMELOOK>
+<BOUNDS>
+<X>0</X>
+<Y>0</Y>
+<W>800</W>
+<H>600</H>
+</BOUNDS>
+<TITLEBAR>false</TITLEBAR>
+<RESIZABLE>false</RESIZABLE>
+<FOCUSABLE>false</FOCUSABLE>
+<VISIBLE>false</VISIBLE>
+</FRAME>
+<!-- Frame: LoginFrame -->
+<FRAME item="LoginFrame" parent="Login">
+<FRAMELOOK>NullFrameLook</FRAMELOOK>
+<BOUNDS>
+<X>200</X>
+<Y>330</Y>
+<W>400</W>
+<H>250</H>
+</BOUNDS>
+<RESIZABLE>true</RESIZABLE>
+<FOCUSABLE>false</FOCUSABLE>
+<VISIBLE>false</VISIBLE>
+</FRAME>
+
+<!-- Label: LoginID -->
+<PICTURE item ="LabelLoginID" parent="LoginFrame">
+<BOUNDS>
+<X>162</X>
+<Y>5</Y>
+<W>76</W>
+<H>15</H>
+</BOUNDS>
+<STRETCH/>
+<BITMAP>label_loginid.png</BITMAP>
+</PICTURE>
+<PICTURE item ="BaseLogin" parent="LoginFrame">
+<BOUNDS>
+<X>100</X>
+<Y>26</Y>
+<W>200</W>
+<H>30</H>
+</BOUNDS>
+<STRETCH/>
+<BITMAP>base_edit.png</BITMAP>
+</PICTURE>
+<!-- Edit: LoginID -->
+<EDIT item="LoginID" parent="LoginFrame">
+<BOUNDS>
+<X>130</X>
+<Y>28</Y>
+<W>140</W>
+<H>22</H>
+</BOUNDS>
+<TEXT></TEXT>
+<VISIBLE>true</VISIBLE>
+</EDIT>
+<!-- Label: Password -->
+<PICTURE item ="LabelPassword" parent="LoginFrame">
+<BOUNDS>
+<X>162</X>
+<Y>57</Y>
+<W>76</W>
+<H>15</H>
+</BOUNDS>
+<STRETCH/>
+<BITMAP>label_password.png</BITMAP>
+</PICTURE>
+<PICTURE item ="BasePassword" parent="LoginFrame">
+<BOUNDS>
+<X>100</X>
+<Y>78</Y>
+<W>200</W>
+<H>30</H>
+</BOUNDS>
+<STRETCH/>
+<BITMAP>base_edit.png</BITMAP>
+</PICTURE>
+<!-- Edit: Password -->
+<EDIT item="LoginPassword" parent="LoginFrame">
+<PASSWORD>true</PASSWORD>
+<BOUNDS>
+<X>130</X>
+<Y>80</Y>
+<W>140</W>
+<H>22</H>
+</BOUNDS>
+<TEXT></TEXT>
+<VISIBLE>true</VISIBLE>
+</EDIT>
+<!-- Login Button -->
+<BMBUTTON item="LoginOK" parent="LoginFrame">
+<BUTTONLOOK>NormalBmButtonLook</BUTTONLOOK>
+<BOUNDS>
+<X>149</X>
+<Y>130</Y>
+<W>102</W>
+<H>30</H>
+</BOUNDS>
+<STRETCH/>
+<DEFAULTKEY>ENTER</DEFAULTKEY>
+<BITMAP type="up">login.png</BITMAP>
+<BITMAP type="over">login_hover.png</BITMAP>
+<BITMAP type="down">login_hover.png</BITMAP>
+</BMBUTTON>
+<!-- Login Button -->
+<BMBUTTON item="LoginOK" parent="LoginFrame">
+<BUTTONLOOK>NormalBmButtonLook</BUTTONLOOK>
+<BOUNDS>
+<X>149</X>
+<Y>170</Y>
+<W>102</W>
+<H>30</H>
+</BOUNDS>
+<STRETCH/>
+<BITMAP type="up">Register.png</BITMAP>
+<BITMAP type="over">Register.png</BITMAP>
+<BITMAP type="down">Register.png</BITMAP>
+</BMBUTTON>
+<!-- ServerSelect -->
+<SERVERVIEW item="SelectedServer" parent="LoginFrame">
+<BOUNDS>
+<X>-1</X>
+<Y>-1</Y>
+<W>0</W>
+<H>0</H>
+</BOUNDS>
+<VISIBLE>false</VISIBLE>
+</SERVERVIEW>
+<!-- Error: Login -->
+<LABEL item="LoginError" parent="LoginFrame">
+<TEXTCOLOR>
+<R>200</R>
+<G>0</G>
+<B>0</B>
+</TEXTCOLOR>
+<BOUNDS>
+<X>13</X>
+<Y>230</Y>
+<W>200</W>
+<H>32</H>
+</BOUNDS>
+<TEXT></TEXT>
+</LABEL>
+<!-- Error: Connection -->
+<LABEL item="Login_ConnectingMsg" parent="Login">
+<FONT>FONTb11b</FONT>
+<TEXTCOLOR>
+<R>255</R>
+<G>255</G>
+<B>255</B>
+</TEXTCOLOR>
+<BOUNDS>
+<X>200</X>
+<Y>450</Y>
+<W>400</W>
+<H>25</H>
+</BOUNDS>
+<STRETCH/>
+<VISIBLE>false</VISIBLE>
+<TEXT></TEXT>
+</LABEL>	
+<!-- Options Button -->
+<BMBUTTON item="OptionFrame" parent="Login">
+<BUTTONLOOK>NormalBmButtonLook</BUTTONLOOK>
+<BOUNDS>
+<X>571</X>
+<Y>550</Y>
+<W>102</W>
+<H>30</H>
+</BOUNDS>
+<STRETCH/>
+<BITMAP type="up">options.png</BITMAP>
+<BITMAP type="over">options_hover.png</BITMAP>
+<BITMAP type="down">options_hover.png</BITMAP>
+</BMBUTTON>	
+<!-- Exit Button -->
+<BMBUTTON item="Exit" parent="Login">
+<BUTTONLOOK>NormalBmButtonLook</BUTTONLOOK>
+<BOUNDS>
+<X>683</X>
+<Y>550</Y>
+<W>102</W>
+<H>30</H>
+</BOUNDS>
+<STRETCH/>
+<DEFAULTKEY>ESCAPE</DEFAULTKEY>
+<CONFIRMMESSAGE>STR:UI_LOGIN_05</CONFIRMMESSAGE>
+<CONFIRMLOOK>DefaultFrameLook</CONFIRMLOOK>
+<BITMAP type="up">ext.png</BITMAP>
+<BITMAP type="over">ext_hover.png</BITMAP>
+<BITMAP type="down">ext_hover.png</BITMAP>
+</BMBUTTON>	
+<!-- Login Hotkey -->
+<BUTTON item="LoginOK" parent="LoginFrame">
+<BUTTONLOOK>NormalButtonLook</BUTTONLOOK>
+<BOUNDS>
+<X>-1</X>
+<Y>-1</Y>
+<W>0</W>
+<H>0</H>
+</BOUNDS>
+<DEFAULTKEY>ENTER</DEFAULTKEY>
+</BUTTON>	
+</XML>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XML >
+
+	<AddXml name="heroman1" 	filename="model/man/man01.xml"> 		</AddXml>
+	<AddXml name="herowoman1" 	filename="model/woman/woman01.xml"> 	</AddXml>
+	<AddElu name="heroman_low1"	filename="model/lo/man_lo01.elu"> 		</AddElu>
+	<AddElu name="heroman_low2"	filename="model/lo/man_lo02.elu"> 		</AddElu>
+	<AddXml name="propman1" 	filename="model/lo/propman01.xml"> 	</AddXml>		
+	<AddXml name="golem" 	filename="model/npc/golem/golem.xml" >  </AddXml>
+	<AddXml name="palmpou_baby" 	filename="model/npc/palmpoa/palmpou_baby.xml">  </AddXml>	
+	<AddXml name="skeletonB" 	filename="model/npc/skeleton/skeletonB.xml" >  </AddXml>
+	<AddXml name="theUnholy" 	filename="model/npc/skeleton/theUnholy.xml" >  </AddXml>
+	<AddXml name="Lich" 	        filename="model/npc/skeleton/Lich.xml" >  </AddXml>
+	<AddXml name="kobolt" 	filename="model/npc/kobolt/kobolt.xml" >  </AddXml>	
+	<AddXml name="kobold_shaman" 	filename="model/npc/kobolt/kobold_shaman.xml">  </AddXml>	
+	<AddXml name="goblin" 	filename="model/npc/goblin/goblin.xml" >  </AddXml>
+	<AddXml name="goblinKB" 	filename="model/npc/goblin/goblinKB.xml" >  </AddXml>
+	<AddXml name="skeletonC" 	filename="model/npc/skeleton/skeletonC.xml">  </AddXml>
+</XML>

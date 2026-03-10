@@ -1,0 +1,29 @@
+Log start : Sat Jan 03 20:17:07 2015
+
+Current Directory : C:\Users\Eduard Jeff\Desktop\Mocro\MocroGunz
+20:17:07:356   [APP] OS version :  (Build 9200)
+20:17:07:405   [APP] Window created successfully.
+20:17:09:579   [ZUpdate] Create.
+20:17:09:579   [ZFileTransfer] Create.
+20:17:09:579   [ZFileTransfer] Create successfully complete.
+20:17:09:579   [ZFileTransfer] Open connection.
+20:17:09:579   [ZFileTransfer] Open connection successfully complete.
+20:17:09:579   [ZFileTransfer] Change directory.
+20:17:09:579   [ZFileTransfer] Change directory successfully complete.
+20:17:09:579   [ZUpdate] Create successfully compete.
+20:17:09:579   [APP] Download patch info file
+20:17:09:579   [ZUpdate] Start update.
+20:17:09:579   [ZFileTransfer] Download file : http://mocro.net/Update/patch.xml  to  patch.xml
+20:17:09:579   [ZFileTransfer] Download successfully complete.
+20:17:10:079   [ZUpdate] Get update info.
+20:17:10:095   [ZUpdate] Get update info successfully complete.
+20:17:10:095   [ZUpdate] Check valid from patch list.
+20:18:24:535   [ZUpdate] Check valid from patch list successfully complete.
+20:18:24:551   [ZUpdate] + Total patch file count : 0
+20:18:24:551   [ZUpdate] + Total patch file size : 0 bytes
+20:18:24:598   [ZUpdate] Destroy.
+20:18:24:598   [ZFileTransfer] Destroy.
+20:18:24:598   [ZFileTransfer] Close connection.
+20:18:24:598   [ZFileTransfer] Close connection successfully complete.
+20:18:24:598   [ZFileTransfer] Destroy successfly complete.
+20:18:24:598   [ZUpdate] Destroy successfully complete.

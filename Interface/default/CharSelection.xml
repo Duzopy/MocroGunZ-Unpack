@@ -1,0 +1,406 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<XML ID="SelChar">
+<Schema xmlns="MaietData" xmlns:dt="MaietDataTypes" />
+<!-- Rewritten CharSelection --> 
+<FRAME item="CharSelection">
+<FRAMELOOK>NullFrameLook</FRAMELOOK>
+<BOUNDS>
+<X>0</X>
+<Y>0</Y>
+<W>800</W>
+<H>600</H>
+</BOUNDS>
+<TITLEBAR>false</TITLEBAR>
+<RESIZABLE>false</RESIZABLE>
+<FOCUSABLE>false</FOCUSABLE>
+<VISIBLE>false</VISIBLE>
+</FRAME>
+<PICTURE item="CharSel_Selectbar0" parent="CharSelection">
+<BOUNDS>
+<X>565</X>
+<Y>320</Y>
+<W>225</W>
+<H>30</H>
+</BOUNDS>
+<STRETCH/>
+<BITMAP>base_edit.png</BITMAP>
+<VISIBLE>true</VISIBLE>
+</PICTURE>
+<PICTURE item="CharSel_Selectbar1" parent="CharSelection">
+<BOUNDS>
+<X>565</X>
+<Y>370</Y>
+<W>225</W>
+<H>30</H>
+</BOUNDS>
+<STRETCH/>
+<BITMAP>base_edit.png</BITMAP>
+<VISIBLE>true</VISIBLE>
+</PICTURE>
+<PICTURE item="CharSel_Selectbar2" parent="CharSelection">
+<BOUNDS>
+<X>565</X>
+<Y>420</Y>
+<W>225</W>
+<H>30</H>
+</BOUNDS>
+<STRETCH/>
+<BITMAP>base_edit.png</BITMAP>
+<VISIBLE>true</VISIBLE>
+</PICTURE>
+<PICTURE item="CharSel_Selectbar3" parent="CharSelection">
+<BOUNDS>
+<X>565</X>
+<Y>470</Y>
+<W>225</W>
+<H>30</H>
+</BOUNDS>
+<STRETCH/>
+<BITMAP>base_edit.png</BITMAP>
+<VISIBLE>true</VISIBLE>
+</PICTURE>
+<BMBUTTON item="CharSel_SelectBtn0" parent="CharSelection">
+<BOUNDS>
+<X>565</X>
+<Y>320</Y>
+<W>225</W>
+<H>30</H>
+</BOUNDS>
+<STRETCH/>
+<BITMAP type="up">base_edit.png</BITMAP>
+<BITMAP type="over">base_edit_hover.png</BITMAP>
+<BITMAP type="down">base_edit_hover.png</BITMAP>
+</BMBUTTON>
+<BMBUTTON item="CharSel_SelectBtn1" parent="CharSelection">
+<BOUNDS>
+<X>565</X>
+<Y>370</Y>
+<W>225</W>
+<H>30</H>
+</BOUNDS>
+<STRETCH/>
+<BITMAP type="up">base_edit.png</BITMAP>
+<BITMAP type="over">base_edit_hover.png</BITMAP>
+<BITMAP type="down">base_edit_hover.png</BITMAP>
+</BMBUTTON>
+<BMBUTTON item="CharSel_SelectBtn2" parent="CharSelection">
+<BOUNDS>
+<X>565</X>
+<Y>420</Y>
+<W>225</W>
+<H>30</H>
+</BOUNDS>
+<STRETCH/>
+<BITMAP type="up">base_edit.png</BITMAP>
+<BITMAP type="over">base_edit_hover.png</BITMAP>
+<BITMAP type="down">base_edit_hover.png</BITMAP>
+</BMBUTTON>
+<BMBUTTON item="CharSel_SelectBtn3" parent="CharSelection">
+<BOUNDS>
+<X>565</X>
+<Y>470</Y>
+<W>225</W>
+<H>30</H>
+</BOUNDS>
+<STRETCH/>
+<BITMAP type="up">base_edit.png</BITMAP>
+<BITMAP type="over">base_edit_hover.png</BITMAP>
+<BITMAP type="down">base_edit_hover.png</BITMAP>
+</BMBUTTON>
+<LABEL item="CharSel_Name0" parent="CharSelection">
+<FONT>FONTb11b</FONT>
+<TEXTCOLOR>
+<R>255</R>
+<G>255</G>
+<B>255</B>
+</TEXTCOLOR>
+<BOUNDS>
+<X>595</X>
+<Y>225</Y>
+<W>150</W>
+<H>24</H>
+</BOUNDS>
+<TEXT>STR:UI_CS_01</TEXT> 
+</LABEL>
+<LABEL item="CharSel_Name1" parent="CharSelection">
+<FONT>FONTb11b</FONT>
+<TEXTCOLOR>
+<R>255</R>
+<G>255</G>
+<B>255</B>
+</TEXTCOLOR>
+<BOUNDS>
+<X>595</X>
+<Y>275</Y>
+<W>150</W>
+<H>24</H>
+</BOUNDS>
+<TEXT>STR:UI_CS_01</TEXT>
+</LABEL>
+<LABEL item="CharSel_Name2" parent="CharSelection">
+<FONT>FONTb11b</FONT>
+<TEXTCOLOR>
+<R>255</R>
+<G>255</G>
+<B>255</B>
+</TEXTCOLOR>
+<BOUNDS>
+<X>595</X>
+<Y>325</Y>
+<W>150</W>
+<H>24</H>
+</BOUNDS>
+<TEXT>STR:UI_CS_01</TEXT>
+</LABEL>
+<LABEL item="CharSel_Name3" parent="CharSelection">
+<FONT>FONTb11b</FONT>
+<TEXTCOLOR>
+<R>255</R>
+<G>255</G>
+<B>255</B>
+</TEXTCOLOR>
+<BOUNDS>
+<X>595</X>
+<Y>375</Y>
+<W>150</W>
+<H>24</H>
+</BOUNDS>
+<TEXT>STR:UI_CS_01</TEXT>
+</LABEL>
+<LABEL item="CharSel_Level0" parent="CharSelection">
+<FONT>FONTa10b</FONT>
+<TEXTCOLOR>
+<R>180</R>
+<G>180</G>
+<B>180</B>
+</TEXTCOLOR>
+<BOUNDS>
+<X>730</X>
+<Y>225</Y>
+<W>150</W>
+<H>24</H>
+</BOUNDS>
+<TEXT>STR:UI_CS_02</TEXT>
+</LABEL>
+<LABEL item="CharSel_Level1" parent="CharSelection">
+<FONT>FONTa10b</FONT>
+<TEXTCOLOR>
+<R>180</R>
+<G>180</G>
+<B>180</B>
+</TEXTCOLOR>
+<BOUNDS>
+<X>730</X>
+<Y>275</Y>
+<W>150</W>
+<H>24</H>
+</BOUNDS>
+<TEXT>STR:UI_CS_02</TEXT>
+</LABEL>
+<LABEL item="CharSel_Level2" parent="CharSelection">
+<FONT>FONTa10b</FONT>
+<TEXTCOLOR>
+<R>180</R>
+<G>180</G>
+<B>180</B>
+</TEXTCOLOR>
+<BOUNDS>
+<X>730</X>
+<Y>325</Y>
+<W>150</W>
+<H>24</H>
+</BOUNDS>
+<TEXT>STR:UI_CS_02</TEXT>
+</LABEL>
+<LABEL item="CharSel_Level3" parent="CharSelection">
+<FONT>FONTa10b</FONT>
+<TEXTCOLOR>
+<R>180</R>
+<G>180</G>
+<B>180</B>
+</TEXTCOLOR>
+<BOUNDS>
+<X>730</X>
+<Y>375</Y>
+<W>150</W>
+<H>24</H>
+</BOUNDS>
+<TEXT>STR:UI_CS_02</TEXT>
+</LABEL>
+<BMBUTTON item="CS_CreateChar" parent="CharSelection">
+<BUTTONLOOK>NormalBmButtonLook</BUTTONLOOK>
+<BOUNDS>
+<X>571</X>
+<Y>265</Y>
+<W>102</W>
+<H>30</H>
+</BOUNDS>
+<STRETCH/>
+<BITMAP type="up">create.png</BITMAP>
+<BITMAP type="over">create_hover.png</BITMAP>
+<BITMAP type="down">create_hover.png</BITMAP>
+</BMBUTTON>	
+<BMBUTTON item="CS_DeleteChar" parent="CharSelection">
+<BUTTONLOOK>NormalBmButtonLook</BUTTONLOOK>
+<BOUNDS>
+<X>683</X>
+<Y>265</Y>
+<W>102</W>
+<H>30</H>
+</BOUNDS>
+<STRETCH/>
+<BITMAP type="up">delete.png</BITMAP>
+<BITMAP type="over">delete_hover.png</BITMAP>
+<BITMAP type="down">delete_hover.png</BITMAP>
+</BMBUTTON>
+<BMBUTTON item="CS_SelectChar" parent="CharSelection">
+<BUTTONLOOK>NormalBmButtonLook</BUTTONLOOK>
+<BOUNDS>
+<X>571</X>
+<Y>550</Y>
+<W>102</W>
+<H>30</H>
+</BOUNDS>
+<STRETCH/>
+<BITMAP type="up">select.png</BITMAP>
+<BITMAP type="over">select_hover.png</BITMAP>
+<BITMAP type="down">select_hover.png</BITMAP>
+</BMBUTTON>	
+<BMBUTTON item="CS_Prev" parent="CharSelection">
+<BUTTONLOOK>NormalBmButtonLook</BUTTONLOOK>
+<BOUNDS>
+<X>683</X>
+<Y>550</Y>
+<W>102</W>
+<H>30</H>
+</BOUNDS>
+<STRETCH/>
+<BITMAP type="up">logout.png</BITMAP>
+<BITMAP type="over">logout_hover.png</BITMAP>
+<BITMAP type="down">logout_hover.png</BITMAP>
+</BMBUTTON>
+<FRAME item="CS_ConfirmDeleteChar">
+<FRAMELOOK>NullFrameLook</FRAMELOOK>
+<BOUNDS>
+<X>0</X>
+<Y>0</Y>
+<W>340</W>
+<H>181</H>
+</BOUNDS>
+<ALIGN>
+<HALIGN>center</HALIGN>
+<VALIGN>center</VALIGN>
+</ALIGN>
+<RESIZABLE>false</RESIZABLE>
+<MOVABLE>false</MOVABLE>
+<VISIBLE>false</VISIBLE>
+</FRAME>
+<LABEL item="CS_Label" parent="CS_ConfirmDeleteChar">
+<BOUNDS>
+<X>56</X>
+<Y>46</Y>
+<W>300</W>
+<H>20</H>
+</BOUNDS>
+<TEXT>STR:UI_CS_07</TEXT>
+</LABEL>
+<LABEL item="CS_Label" parent="CS_ConfirmDeleteChar">
+<BOUNDS>
+<X>80</X>
+<Y>66</Y>
+<W>300</W>
+<H>20</H>
+</BOUNDS>
+<TEXT>STR:UI_CS_08</TEXT>
+</LABEL>
+<PICTURE item ="BaseDeleteCharNameEdit" parent="CS_ConfirmDeleteChar">
+<BOUNDS>
+<X>70</X>
+<Y>90</Y>
+<W>200</W>
+<H>30</H>
+</BOUNDS>
+<STRETCH/>
+<BITMAP>base_edit.png</BITMAP>
+</PICTURE>
+<EDIT item="CS_DeleteCharNameEdit" parent="CS_ConfirmDeleteChar">
+<EDITLOOK>NullEditLook</EDITLOOK>
+<BOUNDS>
+<X>20</X>
+<Y>92</Y>
+<W>140</W>
+<H>24</H>
+</BOUNDS>
+<ALIGN>
+<HALIGN>center</HALIGN>
+</ALIGN>
+</EDIT>
+<BMBUTTON item="CS_DeleteCharButton" parent="CS_ConfirmDeleteChar">
+<BUTTONLOOK>NormalBmButtonLook</BUTTONLOOK>
+<BOUNDS>
+<X>66</X>
+<Y>130</Y>
+<W>102</W>
+<H>30</H>
+</BOUNDS>
+<STRETCH/>
+<BITMAP type="up">okay.png</BITMAP>
+<BITMAP type="over">okay_hover.png</BITMAP>
+<BITMAP type="down">okay_hover.png</BITMAP>
+</BMBUTTON>	
+<BMBUTTON item="CS_CloseConfirmDeleteCharButton" parent="CS_ConfirmDeleteChar">
+<BUTTONLOOK>NormalBmButtonLook</BUTTONLOOK>
+<BOUNDS>
+<X>172</X>
+<Y>130</Y>
+<W>102</W>
+<H>30</H>
+</BOUNDS>
+<STRETCH/>
+<BITMAP type="up">cancel.png</BITMAP>
+<BITMAP type="over">cancel_hover.png</BITMAP>
+<BITMAP type="down">cancel_hover.png</BITMAP>
+</BMBUTTON>	
+<!-- MAIET being stupid and not adding a default key to a button -->
+<BUTTON item="CS_SelectCharDefKey" parent="CharSelection">
+<BOUNDS>
+<X>0</X>
+<Y>0</Y>
+<W>0</W>
+<H>0</H>
+</BOUNDS>
+<TEXT>STR:UI_CS_04</TEXT>
+<DEFAULTKEY>ENTER</DEFAULTKEY>
+</BUTTON>
+<!-- Options Button -->
+<BMBUTTON item="OptionFrame" parent="CharSelection">
+<BUTTONLOOK>NormalBmButtonLook</BUTTONLOOK>
+<BOUNDS>
+<X>571</X>
+<Y>305</Y>
+<W>102</W>
+<H>30</H>
+</BOUNDS>
+<STRETCH/>
+<BITMAP type="up">options.png</BITMAP>
+<BITMAP type="over">options_hover.png</BITMAP>
+<BITMAP type="down">options_hover.png</BITMAP>
+</BMBUTTON>	
+<!-- Exit Button -->
+<BMBUTTON item="Exit" parent="CharSelection">
+<BUTTONLOOK>NormalBmButtonLook</BUTTONLOOK>
+<BOUNDS>
+<X>683</X>
+<Y>305</Y>
+<W>102</W>
+<H>30</H>
+</BOUNDS>
+<STRETCH/>
+<DEFAULTKEY>ESCAPE</DEFAULTKEY>
+<CONFIRMMESSAGE>STR:UI_LOGIN_05</CONFIRMMESSAGE>
+<CONFIRMLOOK>DefaultFrameLook</CONFIRMLOOK>
+<BITMAP type="up">ext.png</BITMAP>
+<BITMAP type="over">ext_hover.png</BITMAP>
+<BITMAP type="down">ext_hover.png</BITMAP>
+</BMBUTTON>	
+</XML>
